@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CICDPipeline", "CICDPipeline\CICDPipeline.csproj", "{F1DC146E-CCE5-46E7-B38B-A66A88B896D6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F1DC146E-CCE5-46E7-B38B-A66A88B896D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1DC146E-CCE5-46E7-B38B-A66A88B896D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1DC146E-CCE5-46E7-B38B-A66A88B896D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1DC146E-CCE5-46E7-B38B-A66A88B896D6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6FDFDDFA-EED3-4228-96B4-DCBC99E69B1F}
+	EndGlobalSection
+EndGlobal
